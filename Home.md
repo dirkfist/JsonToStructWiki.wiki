@@ -25,21 +25,21 @@ The Struct from JSON node converts JSON formatted strings to Structs
 ![](https://raw.githubusercontent.com/dirkfist/JsonToStructWiki/master/StructFromJSON.png)
  
 In general:
-⦁	 When the JSON omits a field that field will be default value (as specified in the struct properties).
-⦁	When the JSON contains a field not present in the Struct it will be ignored. 
-⦁	If the JSON is not properly formatted it will fail.
-⦁	It is an error for the JSON to attempt to set the value of a "SET" field use MAP instead.
+* When the JSON omits a field that field will be default value (as specified in the struct properties).
+* When the JSON contains a field not present in the Struct it will be ignored. 
+* If the JSON is not properly formatted it will fail.
+* It is an error for the JSON to attempt to set the value of a "SET" field use MAP instead.
 
 JSON from URL:
 The JSON from URL node provides web access; it will POST an input string to the given URL and recieve any return value.
   
  ![](https://raw.githubusercontent.com/dirkfist/JsonToStructWiki/master/StructFromURL.png)
 
-⦁	JSON will contain the  server response as a string
-⦁	If the response is other than 200(OK)  execution will continue on the Fail pin.
-⦁	If the connection fails execution will continue on the Fail pin and response string (JSON) will be empty, and 
-⦁	This is a Latent node and therefore won't be available from all blueprints.
-⦁	In general client code should not use this node, but that functionality is deliberately allowed.
+* JSON will contain the  server response as a string
+* If the response is other than 200(OK)  execution will continue on the Fail pin.
+* If the connection fails execution will continue on the Fail pin and response string (JSON) will be empty, and 
+* This is a Latent node and therefore won't be available from all blueprints.
+* In general client code should not use this node, but that functionality is deliberately allowed.
 
 
 
