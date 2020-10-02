@@ -5,7 +5,7 @@ The JSON from Struct node is used is to convert a struct to JSON.
 
 ![](https://raw.githubusercontent.com/dirkfist/JsonToStructWiki/master/jsonFromStructTypes1.png)
  
-Primitive types string, integer, float, enum, and boolean are supported other types are not.
+Primitive types string, integer, float, enum (not supported in 4.25 version), and boolean are supported other types are not.
 
  ![](https://raw.githubusercontent.com/dirkfist/JsonToStructWiki/master/jsonFromStructTypes2.png)
 
@@ -31,7 +31,7 @@ In general:
 * It is an error for the JSON to attempt to set the value of a "SET" field use MAP instead.
 
 JSON from URL:
-The JSON from URL node provides web access; it will POST an input string to the given URL and recieve any return value.
+The JSON from URL node provides web access; it will POST an input string to the given URL and receive any return value.
   
  ![](https://raw.githubusercontent.com/dirkfist/JsonToStructWiki/master/StructFromURL.png)
 
